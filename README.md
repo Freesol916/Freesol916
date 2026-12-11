@@ -1,6 +1,6 @@
 # Freesol916
 
-做 Android 逆向和 LSPosed 模块。手边的设备能刷就刷，刷完给它写点原厂没给的功能。
+做 Android 逆向和 LSPosed 模块。手边的设备能刷就刷，刷完就给它写点原厂没给的功能。
 
 <p>
   <img alt="projects" src="https://img.shields.io/badge/项目-5-2563eb?style=flat-square">
@@ -23,14 +23,14 @@
 | [**NagFree**](https://github.com/Freesol916/FrhelperNagFree) | 法语助手去推广弹窗，并把本地权益判定置真 | 法语助手 26.11.0 | 1.2 | 2026-12-09 |
 | [**COUI 横幅精简**](https://github.com/Freesol916/lsposed-compact-banner) | ColorOS 17 通知横幅压成一行，模糊、透明度、圆角、停留时长可调 | ColorOS 17 | 4.2 | 2026-12-08 |
 | [**1DM+ 动态配色**](https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme) | 1DM+ 换成 Material 3 动态配色，弹窗改 G2 连续曲率圆角 | 1DM+ 18.2 | 1.2.1 | 2026-12-01 |
-| [**QQ音乐弹窗拦截**](https://github.com/Xposed-Modules-Repo/io.github.freesol916.qqmusicnoremind) | 拦掉 moblie 数据下反复弹的「流量提醒」，并触发「不再提醒」回调 | QQ音乐 20.9.0.8 | 1.0 | 2026-10-23 |
+| [**QQ音乐弹窗拦截**](https://github.com/Xposed-Modules-Repo/io.github.freesol916.qqmusicnoremind) | 拦掉 移动数据下反复弹的「流量提醒」，并触发「不再提醒」回调 | QQ音乐 20.9.0.8 | 1.0 | 2026-10-23 |
 
 ## 平时在弄什么
 
 - 逆向与 Hook：拆应用、找总闸、在读取层伪造而不是事后改静态字段。
 - 小屏设备的界面：自适应排版、逐字扫光、把封面重算成流光，宁可写死缓存也不逐帧量字。
 - 跳端链路：adb 反向端口、SMTC 取歌、WinForms 控制台、一键部署脚本。
-- 对颜色和字距不肯将就。另一条支线是摄影和调色，看图片比看代码多。
+- 对颜色和字距比较较真。顺带玩摄影和调色，看图的时间比看代码多。
 
 ## 说明
 
