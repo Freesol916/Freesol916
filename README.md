@@ -22,9 +22,9 @@
 > 按最近提交排序。找完整仓库列表往下翻。
 
 <p>
-  <a href="https://github.com/Freesol916/lx04-aura"><img alt="lx04-aura" src="https://img.shields.io/badge/%F0%9F%8E%B5_AURA-LX04_副屏中枢-22c55e?style=for-the-badge"></a>
-  <a href="https://github.com/Freesol916/lsposed-compact-banner"><img alt="compact-banner" src="https://img.shields.io/badge/%F0%9F%94%94_COUI_横幅精简-ColorOS_17-3b82f6?style=for-the-badge"></a>
-  <a href="https://github.com/Freesol916/FrhelperNagFree"><img alt="NagFree" src="https://img.shields.io/badge/%F0%9F%93%96_NagFree-法语助手-f59e0b?style=for-the-badge"></a>
+  <a href="https://github.com/Freesol916/lx04-aura"><img alt="lx04-aura" src="https://img.shields.io/badge/%F0%9F%8E%B5_AURA-LX04_%E5%89%AF%E5%B1%8F%E4%B8%AD%E6%9E%A2-22c55e?style=for-the-badge"></a>
+  <a href="https://github.com/Freesol916/lsposed-compact-banner"><img alt="compact-banner" src="https://img.shields.io/badge/%F0%9F%94%94_COUI_%E6%A8%AA%E5%B9%85%E7%B2%BE%E7%AE%80-ColorOS_17-3b82f6?style=for-the-badge"></a>
+  <a href="https://github.com/Freesol916/FrhelperNagFree"><img alt="NagFree" src="https://img.shields.io/badge/%F0%9F%93%96_NagFree-%E6%B3%95%E8%AF%AD%E5%8A%A9%E6%89%8B-f59e0b?style=for-the-badge"></a>
 </p>
 
 ### 1 · [AURA](https://github.com/Freesol916/lx04-aura) —— 把小爱触屏音箱改成桌面副屏中枢
@@ -100,12 +100,21 @@ ColorOS 17 的横幅默认是一张大卡片，应用名、时间、群名、消
 
 ---
 
-## 一些数字
+## 一点点数字
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Freesol916&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Freesol916&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top Languages" />
+  <img alt="repos" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE-3-22c55e?style=for-the-badge">
+  <img alt="modules" src="https://img.shields.io/badge/%E8%AE%BE%E5%A4%87%E7%AB%AF%E6%A8%A1%E5%9D%97-8-f59e0b?style=for-the-badge">
+  <img alt="lsposed" src="https://img.shields.io/badge/LSPosed%20%E6%A8%A1%E5%9D%97-2-8b5cf6?style=for-the-badge">
+  <img alt="apk" src="https://img.shields.io/badge/%E6%9C%80%E5%B0%8F%20APK-94%20KB-3b82f6?style=for-the-badge">
 </p>
+
+| 时间 | 拉了什么 |
+| --- | --- |
+| 2026-12-11 | AURA 补上设备层前提（v5 官改包）说明，介绍页定稿 |
+| 2026-12-09 | NagFree 1.2：新增 Activity 级推广页拦截 |
+| 2026-12-08 | 横幅精简 4.2：液态玻璃光效、停留时长可调 |
+| 2026-12-10 | AURA v2.3 发布：一键双端部署包 |
 
 ---
 
