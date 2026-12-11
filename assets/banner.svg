@@ -55,7 +55,7 @@
   <rect x="72" y="70" width="54" height="4" rx="2" fill="url(#hair)"/>
 
   <text x="72" y="163" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="64" font-weight="700" letter-spacing="1.2" fill="url(#nameFill)">Freesol916</text>
-  <text x="74" y="203" font-family="'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="21" fill="#9aa8c0" letter-spacing="0.6">孙总 · Android 逆向 / LSPosed 模块 / 小爱音箱 DIY / 桌面副屏</text>
+  <text x="74" y="203" font-family="'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="21" fill="#9aa8c0" letter-spacing="0.6">Android 逆向 / LSPosed 模块 / 小屏设备 DIY / 桌面副屏</text>
 
   <g font-family="'SFMono-Regular', Consolas, monospace" font-size="13" fill="#7f8ea6">
     <rect x="72" y="238" width="126" height="30" rx="15" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.09"/>
