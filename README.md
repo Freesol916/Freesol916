@@ -2,18 +2,11 @@
   <img src="assets/banner.svg" alt="Freesol916" width="100%" />
 </p>
 
-<p align="center">
-  <img alt="focus" src="https://img.shields.io/badge/focus-Android%20%E9%80%86%E5%90%91%20%C2%B7%20LSPosed%20%C2%B7%20DIY-0ea5e9?style=flat-square">
-  <img alt="device" src="https://img.shields.io/badge/device-%E5%B0%8F%E7%88%B1%E8%A7%A6%E5%B1%8F%E9%9F%B3%E7%AE%B1%20LX04-f59e0b?style=flat-square">
-  <img alt="school" src="https://img.shields.io/badge/BUAA-%E4%B8%AD%E6%B3%95%E6%9C%AA%E6%9D%A5%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2%20%C2%B7%202025-8b5cf6?style=flat-square">
-  <img alt="city" src="https://img.shields.io/badge/%E6%9D%AD%E5%B7%9E-Hangzhou-22c55e?style=flat-square">
-</p>
+## 在做什么
 
-## 三行自我介绍
-
-- 北京航空航天大学 · 中法未来科技学院 2025 级，人在杭州。
-- 习惯把「厂商不给的功能」自己做出来：设备端刷包改模块、系统端写 Xposed 模块、PC 端补控制台。
-- 另一条支线是人像 / 风光摄影与达芬奇调色——所以下面这些项目里，对**颜色**、**字距**、**动画**都特别挑剔。
+- 把厂商不给的功能自己做出来：设备端刷包改模块、系统端写 Xposed 模块、PC 端补控制台。
+- 三条线并行：Android 逆向与 Hook、小屏设备的沉浸式界面、跨端链路与一键部署。
+- 对颜色、字距、动画都不肯将就——另一条支线是摄影与调色，所以这些项目里对视觉细节格外苛刻。
 
 ---
 
