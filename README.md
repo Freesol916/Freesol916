@@ -19,7 +19,7 @@
 
 ## 🔥 最近在做的三个项目
 
-> 按最近提交排序。找完整仓库列表往下翻。
+> 按最近提交排序。完整项目列表在下面。
 
 <p>
   <a href="https://github.com/Freesol916/lx04-aura"><img alt="lx04-aura" src="https://img.shields.io/badge/%F0%9F%8E%B5_AURA-LX04_%E5%89%AF%E5%B1%8F%E4%B8%AD%E6%9E%A2-22c55e?style=for-the-badge"></a>
@@ -72,14 +72,18 @@ ColorOS 17 的横幅默认是一张大卡片，应用名、时间、群名、消
 
 ---
 
-## 所有仓库
+## 📦 全部项目
 
-| 仓库 | 是什么 | 语言 | 最近更新 | 许可 |
+> 后三个模块已发布到 **LSPosed 官方模块仓库**（`Xposed-Modules-Repo`），在 LSPosed 管理器的仓库列表里能直接搜到并检查更新。
+
+| 项目 | 是什么 | 跑在哪 | 版本 | 最近更新 |
 | --- | --- | --- | --- | --- |
-| [**lx04-aura**](https://github.com/Freesol916/lx04-aura) | 小爱 LX04 桌面副屏中枢：歌词舞台 + 8 模块 + 控制中心 + 一键部署 | Java · C# · Python | 2026-12-11 | MIT |
-| [**FrhelperNagFree**](https://github.com/Freesol916/FrhelperNagFree) | 法语助手去弹窗 & 本地权益解锁（LSPosed） | Java | 2026-12-09 | MIT |
-| [**lsposed-compact-banner**](https://github.com/Freesol916/lsposed-compact-banner) | ColorOS 17 全局横幅精简（LSPosed） | Java | 2026-12-08 | Apache-2.0 |
-| `skills-manager-backup` | 自用备份，私有 | — | 2026-10-08 | — |
+| [**AURA**](https://github.com/Freesol916/lx04-aura) | 小爱 LX04 桌面副屏中枢：歌词舞台 + 8 模块 + 控制中心 + 一键部署 | Android 8.1 + Windows | v2.3 | 2026-12-11 |
+| [**NagFree**](https://github.com/Freesol916/FrhelperNagFree) | 法语助手去弹窗 & 本地权益解锁 | 法语助手 26.11.0 | 1.2 | 2026-12-09 |
+| [**COUI 横幅精简**](https://github.com/Freesol916/lsposed-compact-banner) | ColorOS 17 全局横幅压成一行，材质参数可调 | ColorOS 17 / Android 17 | 4.2 | 2026-12-08 |
+| [**1DM+ 动态配色**](https://github.com/Xposed-Modules-Repo/io.github.freesol916.idmtheme) | 1DM+ 的 Material 3 Expressive 动态配色 + G2 连续曲率弹窗 | 1DM+ 18.2 | 1.2.1 | 2026-12-01 |
+| [**QQ音乐弹窗拦截**](https://github.com/Xposed-Modules-Repo/io.github.freesol916.qqmusicnoremind) | 拦 QQ 音乐「流量提醒」弹窗，并自动触发「不再提醒」 | QQ音乐 | 1.0 | 2026-10-23 |
+| `skills-manager-backup` | 自用备份，私有 | — | — | 2026-10-08 |
 
 ---
 
@@ -89,6 +93,7 @@ ColorOS 17 的横幅默认是一张大卡片，应用名、时间、群名、消
   <img alt="java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
   <img alt="android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img alt="lsposed" src="https://img.shields.io/badge/LSPosed%20%2F%20Xposed-8b5cf6?style=flat-square">
+  <img alt="compose" src="https://img.shields.io/badge/Compose%20%2F%20Miuix-4285F4?style=flat-square">
   <img alt="csharp" src="https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white">
   <img alt="python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="powershell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white">
@@ -96,16 +101,16 @@ ColorOS 17 的横幅默认是一张大卡片，应用名、时间、群名、消
   <img alt="davinci" src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=flat-square">
 </p>
 
-> 刷机、反编译、Hook、写 WinForm、做海报，顺手就干。别人说「这音箱做不到」的时候，通常就是开工的时候。
+> 刷机、反编译、Hook、写 WinForm、做海报，顺手就干。别人说「这做不到」的时候，通常就是开工的时候。
 
 ---
 
 ## 一点点数字
 
 <p align="center">
-  <img alt="repos" src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE-3-22c55e?style=for-the-badge">
+  <img alt="projects" src="https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE-5-22c55e?style=for-the-badge">
   <img alt="modules" src="https://img.shields.io/badge/%E8%AE%BE%E5%A4%87%E7%AB%AF%E6%A8%A1%E5%9D%97-8-f59e0b?style=for-the-badge">
-  <img alt="lsposed" src="https://img.shields.io/badge/LSPosed%20%E6%A8%A1%E5%9D%97-2-8b5cf6?style=for-the-badge">
+  <img alt="lsposed" src="https://img.shields.io/badge/LSPosed%20%E6%A8%A1%E5%9D%97-4-8b5cf6?style=for-the-badge">
   <img alt="apk" src="https://img.shields.io/badge/%E6%9C%80%E5%B0%8F%20APK-94%20KB-3b82f6?style=for-the-badge">
 </p>
 
@@ -115,6 +120,8 @@ ColorOS 17 的横幅默认是一张大卡片，应用名、时间、群名、消
 | 2026-12-10 | AURA v2.3 发布：一键双端部署包 |
 | 2026-12-09 | NagFree 1.2：新增 Activity 级推广页拦截 |
 | 2026-12-08 | 横幅精简 4.2：液态玻璃光效、横幅停留时长可调 |
+| 2026-12-01 | 1DM+ 动态配色 1.2.1：中文模块名与 G2 连续曲率可调 |
+| 2026-10-23 | QQ音乐弹窗拦截 1.0 首发 |
 
 ---
 
