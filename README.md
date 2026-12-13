@@ -1,4 +1,7 @@
-<h3 align="center">Freesol916</h3>
+<p align="center">
+  <img src="assets/banner.svg" alt="Freesol916" width="100%" />
+</p>
+
 <p align="center">平时拍照，偶尔写点自己用的 Android 小工具。</p>
 
 <br>
