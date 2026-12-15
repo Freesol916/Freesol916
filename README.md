@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Freesol916" width="100%" />
 </p>
 
-<p align="center">平时拍照，偶尔写点自己用的 Android 小工具。</p>
+<p align="center">平时喜欢拍照，偶尔写点自己用的 Android 小工具。</p>
 
 <br>
 
